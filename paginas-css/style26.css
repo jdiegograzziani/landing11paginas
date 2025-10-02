@@ -1,0 +1,161 @@
+body {
+    margin: 0;
+    font-family: 'Poppins', sans-serif;
+    background-color: #0E111C; /* Color de fondo oscuro */
+    color: #FFFFFF;
+    line-height: 1.6;
+}
+
+.hero-section {
+    min-height: 100vh;
+    display: flex;
+    flex-direction: column;
+    justify-content: space-between;
+    padding: 40px 0;
+    box-sizing: border-box;
+}
+
+.content-wrapper {
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    flex-wrap: wrap; /* Permite que los elementos se envuelvan en pantallas pequeñas */
+    gap: 50px; /* Espacio entre el texto y la imagen */
+    max-width: 1200px;
+    margin: auto;
+    padding: 0 20px;
+}
+
+.text-content {
+    flex: 1;
+    min-width: 300px; /* Ancho mínimo para el contenido de texto */
+    max-width: 500px;
+}
+
+.text-content h1 {
+    font-size: 3.5em; /* Ajusta el tamaño de la fuente según la imagen */
+    font-weight: 700;
+    margin-bottom: 20px;
+    line-height: 1.1;
+}
+
+.text-content h1 .highlight {
+    color: #FF6347; /* Color de resaltado para "juicy bite" */
+}
+
+.burger-thumbnails {
+    display: flex;
+    gap: 10px;
+    margin-bottom: 20px;
+    flex-wrap: wrap;
+}
+
+.burger-thumbnails img {
+    width: 60px; /* Ancho de las miniaturas */
+    height: 40px; /* Alto de las miniaturas */
+    object-fit: cover;
+    border-radius: 5px;
+    cursor: pointer;
+    transition: transform 0.2s ease-in-out;
+}
+
+.burger-thumbnails img:hover {
+    transform: scale(1.05);
+}
+
+.text-content p {
+    font-size: 1em;
+    color: #A0A0A0;
+    margin-bottom: 30px;
+}
+
+.explore-button {
+    background-color: #FF6347;
+    color: #FFFFFF;
+    border: none;
+    padding: 15px 30px;
+    border-radius: 5px;
+    font-size: 1em;
+    font-weight: 600;
+    cursor: pointer;
+    transition: background-color 0.3s ease;
+}
+
+.explore-button:hover {
+    background-color: #e55338;
+}
+
+.image-content {
+    flex: 1;
+    min-width: 400px; /* Ancho mínimo para la imagen */
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+.image-content img {
+    max-width: 100%;
+    height: auto;
+    display: block; /* Elimina espacio extra debajo de la imagen */
+}
+
+.features-bar {
+    display: flex;
+    justify-content: center;
+    gap: 20px; /* Espacio entre los elementos de la barra de características */
+    margin-top: 50px;
+    flex-wrap: wrap;
+}
+
+.feature-item {
+    background-color: #2A2F3D; /* Color de fondo para los items de la barra */
+    color: #FFFFFF;
+    padding: 12px 25px;
+    border-radius: 5px;
+    font-size: 0.9em;
+    font-weight: 400;
+    white-space: nowrap; /* Evita que el texto se rompa en varias líneas */
+}
+
+/* Media Queries para responsividad */
+@media (max-width: 992px) {
+    .content-wrapper {
+        flex-direction: column;
+        text-align: center;
+    }
+
+    .text-content, .image-content {
+        max-width: 100%;
+        min-width: unset;
+    }
+
+    .text-content h1 {
+        font-size: 2.8em;
+    }
+
+    .burger-thumbnails {
+        justify-content: center;
+    }
+}
+
+@media (max-width: 600px) {
+    .text-content h1 {
+        font-size: 2.2em;
+    }
+
+    .explore-button {
+        padding: 12px 25px;
+        font-size: 0.9em;
+    }
+
+    .features-bar {
+        flex-direction: column;
+        align-items: center;
+        gap: 15px;
+    }
+
+    .feature-item {
+        padding: 10px 20px;
+        font-size: 0.85em;
+    }
+}

@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Portfolio de Páginas Web</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600;700&display=swap" rel="stylesheet">
+   
+</head>
+<body>
+    <div class="container">
+        <header>
+            <h1>🌐 Portfolio de Páginas Web</h1>
+            <p class="subtitle">¡11 ideas de Landing Pages para tu e-commerce!</p>
+        </header>
+
+        <div class="grid">
+            <!-- Página 26 -->
+            <div class="card" onclick="goToPage(26)">
+                <div class="icon">🍔</div>
+                <div class="page-number">26</div>
+                <h3 class="page-title">Sitio de Hamburguesas</h3>
+                <p class="page-description">Landing page moderna para restaurantes de comida rapida.</p>
+                <button class="btn">Ver Página →</button>
+            </div>
+
+            <!-- Página 28 -->
+            <div class="card" onclick="goToPage(28)">
+                <div class="icon">✨</div>
+                <div class="page-number">28</div>
+                <h3 class="page-title">Blog Desarolladores</h3>
+                <p class="page-description">Inspiracion para blogs para desarolladores.</p>
+                <button class="btn">Ver Página →</button>
+            </div>
+
+            <!-- Página 29 -->
+            <div class="card" onclick="goToPage(29)">
+                <div class="icon">🗺️</div>
+                <div class="page-number">29</div>
+                <h3 class="page-title">Agencia Turismo</h3>
+                <p class="page-description">Sitio de inspiracion para Agencias de Turismo.</p>
+                <button class="btn">Ver Página →</button>
+            </div>
+
+            <!-- Página 30 -->
+            <div class="card" onclick="goToPage(30)">
+                <div class="icon">🐶</div>
+                <div class="page-number">30</div>
+                <h3 class="page-title">Veterinaria</h3>
+                <p class="page-description">Sitio de inspiracion para pagina de Veterinaria.</p>
+                <button class="btn">Ver Página →</button>
+            </div>
+
+            <!-- Página 43 -->
+            <div class="card" onclick="goToPage(43)">
+                <div class="icon">🕹️</div>
+                <div class="page-number">43</div>
+                <h3 class="page-title">Pagina Tech</h3>
+                <p class="page-description">Sitio vibrante para agencias de tecnologia.</p>
+                <button class="btn">Ver Página →</button>
+            </div>
+
+            <!-- Página 44 -->
+            <div class="card" onclick="goToPage(44)">
+                <div class="icon">☄️</div>
+                <div class="page-number">44</div>
+                <h3 class="page-title">Sitio Espacial</h3>
+                <p class="page-description">Sitio para informacion relacionada con la astronomia.</p>
+                <button class="btn">Ver Página →</button>
+            </div>
+
+            <!-- Página 45 -->
+            <div class="card" onclick="goToPage(45)">
+                <div class="icon">💸</div>
+                <div class="page-number">45</div>
+                <h3 class="page-title">Venta de Productos</h3>
+                <p class="page-description">Diseño minimalista para venta de productos.</p>
+                <button class="btn">Ver Página →</button>
+            </div>
+
+            <!-- Página 46 -->
+            <div class="card" onclick="goToPage(46)">
+                <div class="icon">🛒</div>
+                <div class="page-number">46</div>
+                <h3 class="page-title">Ultra-Minimalista</h3>
+                <p class="page-description">Diseño Ultra-Minimalista para tienda de cualquier nicho.</p>
+                <button class="btn">Ver Página →</button>
+            </div>
+
+            <!-- Página 49 -->
+            <div class="card" onclick="goToPage(49)">
+                <div class="icon">🧽</div>
+                <div class="page-number">49</div>
+                <h3 class="page-title">Pagina Skin-Care</h3>
+                <p class="page-description">Diseño de tienda de Skin-Care.</p>
+                <button class="btn">Ver Página →</button>
+            </div>
+
+            <!-- Página 51 -->
+            <div class="card" onclick="goToPage(51)">
+                <div class="icon">🎤</div>
+                <div class="page-number">51</div>
+                <h3 class="page-title">Blog personal/cientifico</h3>
+                <p class="page-description">Diseño para blog personal o cientifico.</p>
+                <button class="btn">Ver Página →</button>
+            </div>
+
+            <!-- Página 55 -->
+            <div class="card" onclick="goToPage(55)">
+                <div class="icon">💼</div>
+                <div class="page-number">55</div>
+                <h3 class="page-title">Portafolio de Fotografias</h3>
+                <p class="page-description">Diseño de Sitio profesional para subir imagenes fotograficas con descripciones.</p>
+                <button class="btn">Ver Página →</button>
+            </div>
+        </div>
+
+        <footer>
+            <p>© 2025 Portfolio Web. Todos los derechos reservados.</p>
+        </footer>
+    </div>
+
+    <script>
+        function goToPage(pageNumber) {
+            // Aquí es donde redirigirás a cada página
+            // Por ahora solo mostrará un alert, después cambiarás esto por la ruta real
+            window.location.href = `html/pag${pageNumber}.html`;
+        }
+
+        // Animación de entrada de las tarjetas
+        document.addEventListener('DOMContentLoaded', () => {
+            const cards = document.querySelectorAll('.card');
+            cards.forEach((card, index) => {
+                card.style.animation = `fadeInUp 0.5s ease ${index * 0.1}s both`;
+            });
+        });
+    </script>
+</body>
+</html>
